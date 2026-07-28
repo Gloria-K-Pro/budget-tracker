@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Budget Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="card hero-card">
+        <p class="eyebrow">Monthly Budget Planner</p>
+        <h1>Track your spending with clarity</h1>
+        <p class="intro">
+          Stay organized with a polished view of your expenses and your next savings goal.
+        </p>
+      </header>
+
+      <main class="content-grid">
+        <section class="card form-card">
+          <h2>Add Expense</h2>
+          <form>
+            <label for="description">Description</label>
+            <input id="description" type="text" placeholder="Groceries" />
+
+            <label for="amount">Amount</label>
+            <input id="amount" type="number" min="0" step="0.01" placeholder="0.00" />
+
+            <label for="category">Category</label>
+            <select id="category">
+              <option>Housing</option>
+              <option>Food</option>
+              <option>Transport</option>
+              <option>Utilities</option>
+              <option>Entertainment</option>
+            </select>
+
+            <button type="submit">Save Expense</button>
+          </form>
+        </section>
+
+        <section class="card table-card">
+          <h2>Expense Overview</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Description</th>
+                <th>Category</th>
+                <th>Amount</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Groceries</td>
+                <td>Food</td>
+                <td>$78.40</td>
+              </tr>
+              <tr>
+                <td>Metro Pass</td>
+                <td>Transport</td>
+                <td>$32.00</td>
+              </tr>
+              <tr>
+                <td>Internet</td>
+                <td>Utilities</td>
+                <td>$55.00</td>
+              </tr>
+              <tr>
+                <td>Movie Night</td>
+                <td>Entertainment</td>
+                <td>$24.50</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
