@@ -1,13 +1,14 @@
-# Budget Tracker
+# SpendWise Dashboard Shell
 
-This project is a polished version of a simple budget tracking interface built with HTML and CSS only. The design focuses on visual clarity by improving color, typography, spacing, and the presentation of the form and expense table.
+This project now presents a polished dashboard-style interface for a budget planning app. The layout uses CSS Grid for the overall page structure and Flexbox for the header, navigation, and summary cards.
 
 ## What was built
-- A refined page header with a clear hero section
-- A styled Add Expense form with modern inputs and buttons
-- A professional expense table with headers, borders, and alternating row colors
-- Consistent spacing and card-like sections using the CSS box model
+- A responsive sidebar and main dashboard panel
+- A top header with a primary action button
+- Six static category cards for Food, Transport, Rent, Entertainment, Savings, and Utilities
+- Subtle hover and keyboard-focus animations for the cards
+- A dark-theme variant that activates automatically in darker color schemes
 
 ## File overview
-- index.html: Contains the page structure for the heading, form, and expense table.
-- style.css: Applies the visual design, including the color palette, fonts, table styling, and box model layout.
+- index.html: Contains the dashboard structure, including the sidebar, header, summary cards, and overview panel.
+- style.css: Applies the theme using CSS custom properties, responsive grid/flexbox layouts, card interactions, and dark-mode overrides.

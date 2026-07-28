@@ -3,81 +3,124 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Budget Tracker</title>
+    <title>SpendWise Dashboard</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="page-shell">
-      <header class="card hero-card">
-        <p class="eyebrow">Monthly Budget Planner</p>
-        <h1>Track your spending with clarity</h1>
-        <p class="intro">
-          Stay organized with a polished view of your expenses and your next savings goal.
-        </p>
-      </header>
+    <div class="dashboard-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">S</div>
+          <div>
+            <h2>SpendWise</h2>
+            <p>Budget dashboard</p>
+          </div>
+        </div>
 
-      <main class="content-grid">
-        <section class="card form-card">
-          <h2>Add Expense</h2>
-          <form>
-            <label for="description">Description</label>
-            <input id="description" type="text" placeholder="Groceries" />
+        <nav class="sidebar-nav" aria-label="Sidebar navigation">
+          <a class="nav-item active" href="#">Overview</a>
+          <a class="nav-item" href="#">Accounts</a>
+          <a class="nav-item" href="#">Budgets</a>
+          <a class="nav-item" href="#">Insights</a>
+          <a class="nav-item" href="#">Settings</a>
+        </nav>
 
-            <label for="amount">Amount</label>
-            <input id="amount" type="number" min="0" step="0.01" placeholder="0.00" />
+        <div class="sidebar-card">
+          <p class="pill">Goal</p>
+          <h3>Save 20% this month</h3>
+          <p>Keep your essentials steady and reduce impulse spending.</p>
+        </div>
+      </aside>
 
-            <label for="category">Category</label>
-            <select id="category">
-              <option>Housing</option>
-              <option>Food</option>
-              <option>Transport</option>
-              <option>Utilities</option>
-              <option>Entertainment</option>
-            </select>
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Dash overview</p>
+            <h1>Welcome back, Maya</h1>
+          </div>
+          <button class="primary-btn" type="button">+ Add expense</button>
+        </header>
 
-            <button type="submit">Save Expense</button>
-          </form>
+        <section class="overview-card">
+          <div class="overview-copy">
+            <p class="eyebrow">This month</p>
+            <h2>Balanced spending with room to save</h2>
+            <p>
+              Your core essentials are on track and your emergency cushion remains strong.
+            </p>
+          </div>
+          <div class="overview-metric">
+            <span>$3,240</span>
+            <small>Projected savings</small>
+          </div>
         </section>
 
-        <section class="card table-card">
-          <h2>Expense Overview</h2>
-          <table>
-            <thead>
-              <tr>
-                <th>Description</th>
-                <th>Category</th>
-                <th>Amount</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Groceries</td>
-                <td>Food</td>
-                <td>$78.40</td>
-              </tr>
-              <tr>
-                <td>Metro Pass</td>
-                <td>Transport</td>
-                <td>$32.00</td>
-              </tr>
-              <tr>
-                <td>Internet</td>
-                <td>Utilities</td>
-                <td>$55.00</td>
-              </tr>
-              <tr>
-                <td>Movie Night</td>
-                <td>Entertainment</td>
-                <td>$24.50</td>
-              </tr>
-            </tbody>
-          </table>
+        <section class="cards-grid" aria-label="Category summary cards">
+          <article class="category-card" tabindex="0">
+            <div class="card-top">
+              <span class="icon">🍽️</span>
+              <span class="chip positive">+4%</span>
+            </div>
+            <h3>Food</h3>
+            <p class="amount">$320</p>
+            <p class="detail">Groceries & dining out</p>
+          </article>
+
+          <article class="category-card" tabindex="0">
+            <div class="card-top">
+              <span class="icon">🚇</span>
+              <span class="chip">On plan</span>
+            </div>
+            <h3>Transport</h3>
+            <p class="amount">$84</p>
+            <p class="detail">Commute and transit</p>
+          </article>
+
+          <article class="category-card" tabindex="0">
+            <div class="card-top">
+              <span class="icon">🏠</span>
+              <span class="chip">Fixed</span>
+            </div>
+            <h3>Rent</h3>
+            <p class="amount">$1,450</p>
+            <p class="detail">Monthly housing cost</p>
+          </article>
+
+          <article class="category-card" tabindex="0">
+            <div class="card-top">
+              <span class="icon">🎬</span>
+              <span class="chip warning">Watch</span>
+            </div>
+            <h3>Entertainment</h3>
+            <p class="amount">$110</p>
+            <p class="detail">Streaming and outings</p>
+          </article>
+
+          <article class="category-card" tabindex="0">
+            <div class="card-top">
+              <span class="icon">💰</span>
+              <span class="chip positive">Ahead</span>
+            </div>
+            <h3>Savings</h3>
+            <p class="amount">$600</p>
+            <p class="detail">Emergency fund transfer</p>
+          </article>
+
+          <article class="category-card" tabindex="0">
+            <div class="card-top">
+              <span class="icon">⚡</span>
+              <span class="chip">Stable</span>
+            </div>
+            <h3>Utilities</h3>
+            <p class="amount">$180</p>
+            <p class="detail">Electricity and internet</p>
+          </article>
         </section>
       </main>
     </div>
